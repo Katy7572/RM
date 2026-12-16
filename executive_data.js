@@ -1,19 +1,242 @@
-// 高管变动数据 - 2026-12-16 06:45
+// 高管变动数据 - 2026-12-16 21:54
 window.__EXECUTIVE_DATA__ = {
-  "2026-12-15": [
+  "2026-12-16": [
     {
-      "id": "1225728902",
-      "stock_code": "688836",
-      "stock_name": "宇树科技",
+      "id": "1225730813",
+      "stock_code": "00038",
+      "stock_name": "第一拖拉机股份",
       "change_type": "变动",
       "person_name": "",
       "position": "董事",
       "change_reason": "",
-      "announce_date": "2026-12-15",
+      "announce_date": "2026-12-16",
       "status": "已生效",
-      "title": "董事、高级管理人员持股及变动管理制度",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728902.PDF"
+      "title": "董事会秘书及公司秘书变更；及豁免严格遵守上市规则第3.28及8.17条",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730813.PDF"
     },
+    {
+      "id": "1225730965",
+      "stock_code": "02016",
+      "stock_name": "浙商银行",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "海外监管公告 - 董事和高级管理人员持有本行股份及其变动管理办法",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730965.PDF"
+    },
+    {
+      "id": "1225730895",
+      "stock_code": "01869",
+      "stock_name": "猫屎咖啡控股",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "(1)独立非执行董事辞任；(2)委任独立非执行董事；及(3)董事委员会组成之变动",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730895.PDF"
+    },
+    {
+      "id": "1225730840",
+      "stock_code": "01355",
+      "stock_name": "生物系统工程",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "(1)委任执行董事；(2)独立非执行董事辞任；(3)委任独立非执行董事；及(4)董事委员会组成变动",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730840.PDF"
+    },
+    {
+      "id": "1225730815",
+      "stock_code": "01059",
+      "stock_name": "看通集团",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "退任及委任独立非执行董事及董事会委员会组成变动",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730815.PDF"
+    },
+    {
+      "id": "1225730892",
+      "stock_code": "02249",
+      "stock_name": "晶合集成",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "海外监管公告-关于公司高级管理人员变动的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730892.PDF"
+    },
+    {
+      "id": "1225730515",
+      "stock_code": "300739",
+      "stock_name": "明阳电路",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "财务总监",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于财务总监辞职暨指定人员代行财务总监职责的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730515.PDF"
+    },
+    {
+      "id": "1225731012",
+      "stock_code": "01527",
+      "stock_name": "天洁环境",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "待生效",
+      "title": "拟辞任独立非执行董事",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225731012.PDF"
+    },
+    {
+      "id": "1225730974",
+      "stock_code": "01142",
+      "stock_name": "能源及能量环球",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "执行董事辞任",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730974.PDF"
+    },
+    {
+      "id": "1225730944",
+      "stock_code": "02670",
+      "stock_name": "云迹",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "执行董事及总经理辞任 建议委任执行董事及委任总经理",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730944.PDF"
+    },
+    {
+      "id": "1225730332",
+      "stock_code": "00325",
+      "stock_name": "布鲁可",
+      "change_type": "辞职",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "非执行董事辞任",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730332.PDF"
+    },
+    {
+      "id": "1225730344",
+      "stock_code": "301183",
+      "stock_name": "东田微",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于聘任高级管理人员的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730344.PDF"
+    },
+    {
+      "id": "1225730369",
+      "stock_code": "300198",
+      "stock_name": "*ST纳川",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于聘任董事会秘书的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730369.PDF"
+    },
+    {
+      "id": "1225730837",
+      "stock_code": "300437",
+      "stock_name": "清水源",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于董事会完成换届选举及聘任高级管理人员和证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730837.PDF"
+    },
+    {
+      "id": "1225730757",
+      "stock_code": "300406",
+      "stock_name": "九强生物",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于董事会完成换届选举及聘任高级管理人员、内部审计负责人、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730757.PDF"
+    },
+    {
+      "id": "1225730845",
+      "stock_code": "300106",
+      "stock_name": "西部牧业",
+      "change_type": "换届",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于董事会完成换届选举的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730845.PDF"
+    },
+    {
+      "id": "1225730521",
+      "stock_code": "300244",
+      "stock_name": "迪安诊断",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730521.PDF"
+    },
+    {
+      "id": "1225730341",
+      "stock_code": "300120",
+      "stock_name": "经纬辉开",
+      "change_type": "换届",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-16",
+      "status": "已生效",
+      "title": "关于完成董事会换届选举的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730341.PDF"
+    }
+  ],
+  "2026-12-15": [
     {
       "id": "1225728800",
       "stock_code": "000883",
@@ -132,6 +355,32 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225727222.PDF"
     },
     {
+      "id": "1225730606",
+      "stock_code": "920071",
+      "stock_name": "金钛股份",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "董事、高级管理人员变动公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730606.PDF"
+    },
+    {
+      "id": "1225728902",
+      "stock_code": "688836",
+      "stock_name": "宇树科技",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "董事、高级管理人员持股及变动管理制度",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728902.PDF"
+    },
+    {
       "id": "1225726863",
       "stock_code": "301716",
       "stock_name": "鸿富诚",
@@ -221,6 +470,19 @@ window.__EXECUTIVE_DATA__ = {
       "status": "已生效",
       "title": "独立非执行董事之变动及董事委员会组成之变动",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728579.PDF"
+    },
+    {
+      "id": "1225730683",
+      "stock_code": "920896",
+      "stock_name": "旺成科技",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "",
+      "change_reason": "",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "高级管理人员变动公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730683.PDF"
     },
     {
       "id": "1225728382",
@@ -379,30 +641,56 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225727389.PDF"
     },
     {
-      "id": "1225728550",
-      "stock_code": "688599",
-      "stock_name": "天合光能",
+      "id": "1225728416",
+      "stock_code": "001395",
+      "stock_name": "亚联机械",
       "change_type": "聘任",
       "person_name": "",
       "position": "董事",
-      "change_reason": "换届",
+      "change_reason": "任期届满",
       "announce_date": "2026-12-15",
       "status": "已生效",
-      "title": "天合光能股份有限公司关于完成董事会换届选举及聘任高级管理人员、证券事务代表的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728550.PDF"
+      "title": "关于董事会完成换届选举及聘任高级管理人员、内部审计机构负责人、证券事务代表暨部分人员任期届满离任的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728416.PDF"
     },
     {
-      "id": "1225728364",
-      "stock_code": "002805",
-      "stock_name": "丰元股份",
+      "id": "1225728199",
+      "stock_code": "603810",
+      "stock_name": "丰山集团",
       "change_type": "聘任",
       "person_name": "",
       "position": "董事",
       "change_reason": "换届",
       "announce_date": "2026-12-15",
       "status": "已生效",
-      "title": "关于董事会完成换届选举暨聘任高级管理人员、证券事务代表及内部审计负责人的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728364.PDF"
+      "title": "关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728199.PDF"
+    },
+    {
+      "id": "1225727890",
+      "stock_code": "688173",
+      "stock_name": "希荻微",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "希荻微关于完成董事会换届选举及聘任高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727890.PDF"
+    },
+    {
+      "id": "1225727835",
+      "stock_code": "688796",
+      "stock_name": "百奥赛图",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "百奥赛图（北京）医药科技股份有限公司关于完成董事会换届选举、聘任高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727835.PDF"
     },
     {
       "id": "1225727955",
@@ -535,6 +823,32 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225727159.PDF"
     },
     {
+      "id": "1225730226",
+      "stock_code": "920821",
+      "stock_name": "则成电子",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "关于补选第四届董事会专门委员会委员的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730226.PDF"
+    },
+    {
+      "id": "1225730220",
+      "stock_code": "920339",
+      "stock_name": "恒太照明",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "关于补选第二届董事会专门委员会委员的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730220.PDF"
+    },
+    {
       "id": "1225728598",
       "stock_code": "000915",
       "stock_name": "华特达因",
@@ -561,6 +875,45 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729161.PDF"
     },
     {
+      "id": "1225730215",
+      "stock_code": "920124",
+      "stock_name": "南特科技",
+      "change_type": "换届",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "第六届董事会专门委员会换届公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225730215.PDF"
+    },
+    {
+      "id": "1225729679",
+      "stock_code": "920113",
+      "stock_name": "邦泽创科",
+      "change_type": "换届",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "关于董事会、高级管理人员延期换届的提示性公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729679.PDF"
+    },
+    {
+      "id": "1225729618",
+      "stock_code": "920069",
+      "stock_name": "普昂医疗",
+      "change_type": "换届",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "第三届董事会专门委员会换届公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225729618.PDF"
+    },
+    {
       "id": "1225728847",
       "stock_code": "300153",
       "stock_name": "科泰电源",
@@ -572,6 +925,19 @@ window.__EXECUTIVE_DATA__ = {
       "status": "已生效",
       "title": "关于董事会换届选举的公告",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728847.PDF"
+    },
+    {
+      "id": "1225728550",
+      "stock_code": "688599",
+      "stock_name": "天合光能",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-15",
+      "status": "已生效",
+      "title": "天合光能股份有限公司关于完成董事会换届选举及聘任高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728550.PDF"
     },
     {
       "id": "1225728509",
@@ -587,56 +953,17 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728509.PDF"
     },
     {
-      "id": "1225728416",
-      "stock_code": "001395",
-      "stock_name": "亚联机械",
-      "change_type": "聘任",
-      "person_name": "",
-      "position": "董事",
-      "change_reason": "任期届满",
-      "announce_date": "2026-12-15",
-      "status": "已生效",
-      "title": "关于董事会完成换届选举及聘任高级管理人员、内部审计机构负责人、证券事务代表暨部分人员任期届满离任的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728416.PDF"
-    },
-    {
-      "id": "1225728199",
-      "stock_code": "603810",
-      "stock_name": "丰山集团",
+      "id": "1225728364",
+      "stock_code": "002805",
+      "stock_name": "丰元股份",
       "change_type": "聘任",
       "person_name": "",
       "position": "董事",
       "change_reason": "换届",
       "announce_date": "2026-12-15",
       "status": "已生效",
-      "title": "关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728199.PDF"
-    },
-    {
-      "id": "1225727890",
-      "stock_code": "688173",
-      "stock_name": "希荻微",
-      "change_type": "聘任",
-      "person_name": "",
-      "position": "董事",
-      "change_reason": "换届",
-      "announce_date": "2026-12-15",
-      "status": "已生效",
-      "title": "希荻微关于完成董事会换届选举及聘任高级管理人员、证券事务代表的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727890.PDF"
-    },
-    {
-      "id": "1225727835",
-      "stock_code": "688796",
-      "stock_name": "百奥赛图",
-      "change_type": "聘任",
-      "person_name": "",
-      "position": "董事",
-      "change_reason": "换届",
-      "announce_date": "2026-12-15",
-      "status": "已生效",
-      "title": "百奥赛图（北京）医药科技股份有限公司关于完成董事会换届选举、聘任高级管理人员、证券事务代表的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225727835.PDF"
+      "title": "关于董事会完成换届选举暨聘任高级管理人员、证券事务代表及内部审计负责人的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-16/1225728364.PDF"
     },
     {
       "id": "1225727449",
@@ -797,32 +1124,6 @@ window.__EXECUTIVE_DATA__ = {
   ],
   "2026-12-14": [
     {
-      "id": "1225727259",
-      "stock_code": "920363",
-      "stock_name": "莱赛激光",
-      "change_type": "变动",
-      "person_name": "",
-      "position": "",
-      "change_reason": "",
-      "announce_date": "2026-12-14",
-      "status": "已生效",
-      "title": "高级管理人员变动公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225727259.PDF"
-    },
-    {
-      "id": "1225725156",
-      "stock_code": "002713",
-      "stock_name": "东易日盛",
-      "change_type": "变动",
-      "person_name": "",
-      "position": "董事",
-      "change_reason": "",
-      "announce_date": "2026-12-14",
-      "status": "已生效",
-      "title": "董事、高级管理人员所持公司股份及其变动管理制度（2026年12月）",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725156.PDF"
-    },
-    {
       "id": "1225726319",
       "stock_code": "000906",
       "stock_name": "浙商中拓",
@@ -927,6 +1228,19 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225726400.PDF"
     },
     {
+      "id": "1225725156",
+      "stock_code": "002713",
+      "stock_name": "东易日盛",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "董事、高级管理人员所持公司股份及其变动管理制度（2026年12月）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725156.PDF"
+    },
+    {
       "id": "1225724150",
       "stock_code": "002685",
       "stock_name": "华东重机",
@@ -953,6 +1267,19 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225727532.PDF"
     },
     {
+      "id": "1225727259",
+      "stock_code": "920363",
+      "stock_name": "莱赛激光",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "",
+      "change_reason": "",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "高级管理人员变动公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225727259.PDF"
+    },
+    {
       "id": "1225724891",
       "stock_code": "600185",
       "stock_name": "珠免集团",
@@ -964,6 +1291,45 @@ window.__EXECUTIVE_DATA__ = {
       "status": "已生效",
       "title": "关于高级管理人员变动的公告",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724891.PDF"
+    },
+    {
+      "id": "1225728157",
+      "stock_code": "920268",
+      "stock_name": "百迈科",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "董事、高级管理人员离职管理制度",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225728157.PDF"
+    },
+    {
+      "id": "1225725099",
+      "stock_code": "301075",
+      "stock_name": "多瑞医药",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "董事和高级管理人员离职管理制度",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725099.PDF"
+    },
+    {
+      "id": "1225725045",
+      "stock_code": "300125",
+      "stock_name": "聆达股份",
+      "change_type": "变动",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "董事、高级管理人员离职管理制度（2026年12月）",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725045.PDF"
     },
     {
       "id": "1225724567",
@@ -1122,43 +1488,43 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724198.PDF"
     },
     {
-      "id": "1225725530",
-      "stock_code": "600546",
-      "stock_name": "山煤国际",
-      "change_type": "辞职",
-      "person_name": "",
-      "position": "",
-      "change_reason": "",
-      "announce_date": "2026-12-14",
-      "status": "已生效",
-      "title": "山煤国际关于高级管理人员离任暨聘任的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725530.PDF"
-    },
-    {
-      "id": "1225723923",
-      "stock_code": "603293",
-      "stock_name": "埃泰克",
-      "change_type": "聘任",
-      "person_name": "",
-      "position": "财务总监",
-      "change_reason": "",
-      "announce_date": "2026-12-14",
-      "status": "已生效",
-      "title": "关于高级管理人员职务调整及聘任财务总监的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225723923.PDF"
-    },
-    {
-      "id": "1225723543",
-      "stock_code": "002241",
-      "stock_name": "歌尔股份",
+      "id": "1225726326",
+      "stock_code": "000815",
+      "stock_name": "美利云",
       "change_type": "变动",
       "person_name": "",
       "position": "",
       "change_reason": "",
       "announce_date": "2026-12-14",
       "status": "已生效",
-      "title": "关于聘任公司高级管理人员的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225723543.PDF"
+      "title": "中冶美利云产业投资股份有限公司关于聘任高级管理人员的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225726326.PDF"
+    },
+    {
+      "id": "1225725610",
+      "stock_code": "600288",
+      "stock_name": "大恒科技",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "大恒新纪元科技股份有限公司关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725610.PDF"
+    },
+    {
+      "id": "1225724335",
+      "stock_code": "300439",
+      "stock_name": "美康生物",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "董事",
+      "change_reason": "换届",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "关于董事会完成换届选举及聘任公司高级管理人员、证券事务代表的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724335.PDF"
     },
     {
       "id": "1225726021",
@@ -1250,6 +1616,19 @@ window.__EXECUTIVE_DATA__ = {
       "status": "已生效",
       "title": "关于聘任公司副总经理的公告",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225723463.PDF"
+    },
+    {
+      "id": "1225723923",
+      "stock_code": "603293",
+      "stock_name": "埃泰克",
+      "change_type": "聘任",
+      "person_name": "",
+      "position": "财务总监",
+      "change_reason": "",
+      "announce_date": "2026-12-14",
+      "status": "已生效",
+      "title": "关于高级管理人员职务调整及聘任财务总监的公告",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225723923.PDF"
     },
     {
       "id": "1225725630",
@@ -1460,19 +1839,6 @@ window.__EXECUTIVE_DATA__ = {
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725640.PDF"
     },
     {
-      "id": "1225725610",
-      "stock_code": "600288",
-      "stock_name": "大恒科技",
-      "change_type": "聘任",
-      "person_name": "",
-      "position": "董事",
-      "change_reason": "换届",
-      "announce_date": "2026-12-14",
-      "status": "已生效",
-      "title": "大恒新纪元科技股份有限公司关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225725610.PDF"
-    },
-    {
       "id": "1225724833",
       "stock_code": "300260",
       "stock_name": "新莱应材",
@@ -1497,19 +1863,6 @@ window.__EXECUTIVE_DATA__ = {
       "status": "已生效",
       "title": "博汇科技关于公司董事会换届选举的公告",
       "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724745.PDF"
-    },
-    {
-      "id": "1225724335",
-      "stock_code": "300439",
-      "stock_name": "美康生物",
-      "change_type": "聘任",
-      "person_name": "",
-      "position": "董事",
-      "change_reason": "换届",
-      "announce_date": "2026-12-14",
-      "status": "已生效",
-      "title": "关于董事会完成换届选举及聘任公司高级管理人员、证券事务代表的公告",
-      "url": "https://static.cninfo.com.cn/finalpage/2026-12-15/1225724335.PDF"
     },
     {
       "id": "1225724312",
