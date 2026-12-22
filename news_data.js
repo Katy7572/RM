@@ -1,27 +1,387 @@
-// L1 市场级新闻舆情 - 自动生成于 2026-12-21 21:50
+// L1 市场级新闻舆情 - 自动生成于 2026-12-22 20:02
 window.__NEWS_DATA__ = {
-  "date": "2026-12-21",
-  "total": 160,
+  "date": "2026-12-22",
+  "total": 162,
   "data": [
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "【调研快报】电科思仪接待东吴证券等13家机构调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-21 21:57:26",
+      "title": "券商前瞻2027年AI投资 国产算力产业链受青睐",
+      "type": "研报资讯",
+      "publish_time": "2026-12-23 02:01:25",
       "source": "东方财富",
       "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960515295.html"
+      "url": "http://finance.eastmoney.com/a/202612233961628195.html"
     },
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "13家券商遭遇黑客盗号下单 港交所、香港证监会发声",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 20:51:22",
+      "title": "调研次数超4500次 近600家外资下半年密集调研A股",
+      "type": "调研信息",
+      "publish_time": "2026-12-23 01:53:32",
       "source": "东方财富",
       "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960441550.html"
+      "url": "http://finance.eastmoney.com/a/202612233961624474.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "全球智驾商业化提速 20只股机构预测业绩持续高增",
+      "type": "研报资讯",
+      "publish_time": "2026-12-23 01:53:15",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612233961624288.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "两位券商老将创办私募",
+      "type": "研报资讯",
+      "publish_time": "2026-12-23 00:05:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612233961612239.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "海博思创（688411.SH）脱水研报：全球储能装机增速或放缓，海外订单撑起2027年盈利高增长预期",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 20:50:08",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202612223961483127.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】金奥博接待国信证券等2家机构调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 20:11:09",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961441052.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】沃尔核材接待衡颐资管等6家机构调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 20:00:11",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961435865.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】嘉曼服饰接待华创证券调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 19:55:10",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961430145.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】易普力接待申万宏源等2家机构调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 19:53:11",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961429832.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "外资收购、企业出走双重夹击 分析师警告：伦敦股市或将失去意义",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 19:28:59",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961402844.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】金智科技接待中泰证券调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 19:16:11",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961386612.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "沪深300ETF华泰柏瑞尾盘5分钟成交41亿！宽基ETF为何再放量？",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 18:58:13",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961382724.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "全球智驾产业加快推进 20只概念股业绩有望高增长",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 18:20:42",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202612223961356995.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "证券板块展现安全边际，证券ETF国泰（512880）标的指数收跌0.41%",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 18:07:12",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961394670.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "财政部湖南监管局：统筹发展和安全 守牢财政运行安全底线",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 17:59:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961393787.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】立昂微接待伟星资产等15家机构调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 17:52:10",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961334935.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】丰倍生物接待通过上证路演中心参加\"丰倍生物2026年第三季度业绩说明会\"的网上投资者调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 17:47:07",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961332090.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】中通客车接待国金证券调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 17:46:07",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961331777.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "AI拉大券商差距，证券业IT建设迎来十大变化",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 17:46:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961334526.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【调研快报】海博思创接待投资者调研",
+      "type": "调研信息",
+      "publish_time": "2026-12-22 17:40:09",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961329625.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "中证小盘500指数ETF今日合计成交额90.37亿元，环比增加45.45%",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 16:32:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961307849.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "5只上证科创板50成份指数ETF成交放量，成交额环比均增加超亿元",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 16:32:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961307987.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "上证50ETF华夏成交额58.32亿元，较上一日全天放量224.55%",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 16:06:00",
+      "source": "东方财富",
+      "sentiment": "negative",
+      "url": "http://finance.eastmoney.com/a/202612223961263577.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "ETF市场成交额报5245.3亿元，多只宽基ETF显著放量",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 15:23:25",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961235644.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【风口研报】模型呈现非线性成长速度 本轮机器人行情持续性或超预期",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 15:10:00",
+      "source": "东方财富",
+      "sentiment": "negative",
+      "url": "http://finance.eastmoney.com/a/202612223961222521.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "多只宽基ETF现爆量成交 沪深300ETF华泰柏瑞（510300）成交195.6亿创近11个月天量",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 15:09:20",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961223769.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "沪深300ETF华泰柏瑞（510300）尾盘成交激增 10分钟内成交超70亿元",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 14:52:05",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961403353.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "沪深300ETF华泰柏瑞（510300）再次大幅放量",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 14:52:04",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961220791.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "沪深300ETF华泰柏瑞510300大幅放量",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 14:28:04",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961201648.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "午后多只宽基ETF显著放量 沪深300ETF华泰柏瑞10分钟成交超20亿",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 14:21:46",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961188429.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "年内沪市中期分红到账超6700亿元！红利ETF华泰柏瑞510880标的指数股息率升至4.35%",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 14:13:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961532955.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "再造一个“新宏旺”",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 14:00:48",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961198181.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "11月比亚迪获3家券商强推，老凤祥、赛力斯评级被下调丨券商评级观察",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 13:08:47",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202612223961176286.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "券商年底集中派现，券商ETF银华（159842）等盘中交投活跃",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 09:40:32",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961084169.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "两市ETF两融余额较上一日增加16.31亿元",
+      "type": "市场快讯",
+      "publish_time": "2026-12-22 09:34:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223961088958.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "券商晨会观点速递",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 08:29:19",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612223960868174.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "券商年底集中派现 板块估值静待修复",
+      "type": "研报资讯",
+      "publish_time": "2026-12-22 07:18:33",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202612223960756337.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "扎堆调研！上周公募目光锁定先进制造和硬科技",
+      "type": "调研信息",
+      "publish_time": "2026-12-21 21:53:51",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202612213961208088.html"
     },
     {
       "stock_code": "",
@@ -32,16 +392,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202612213960454718.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "稀缺牌照，3家券商启动申请！",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 20:39:00",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612213960449079.html"
     },
     {
       "stock_code": "",
@@ -62,36 +412,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612213960339455.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【调研快报】凌钢股份接待中泰证券调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-21 18:53:24",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960330677.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "量子科技板块迎来重要消息 机构看好这些潜力股（附股）",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 18:45:03",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612213960328416.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "计算机ETF上涨；ETF赛道再迎“新玩家”|ETF晚报",
-      "type": "市场快讯",
-      "publish_time": "2026-12-21 18:23:29",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612213960342892.html"
     },
     {
       "stock_code": "",
@@ -122,26 +442,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612213960304950.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "疑似出现券商网络安全事故！港交所最新回应！",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 17:44:00",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612213960324680.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【调研快报】鞍钢股份接待永赢基金调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-21 17:41:17",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960299158.html"
     },
     {
       "stock_code": "",
@@ -192,26 +492,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612213960495210.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【调研快报】正弦电气接待倚锋投资调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-21 16:02:19",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960226684.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【调研快报】香溢融通接待国诚投资调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-21 15:54:13",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960217373.html"
     },
     {
       "stock_code": "",
@@ -276,16 +556,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "暂停交易！这家券商疑遭网络攻击！港交所最新回应",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 14:31:10",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213960158770.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "港交所回应券商疑遭网络攻击",
       "type": "研报资讯",
       "publish_time": "2026-12-21 14:30:13",
@@ -316,16 +586,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "天风证券：震荡分化、趋势向好丨券商晨会精选",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 11:25:00",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612213960090562.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "皓元医药盘中涨停",
       "type": "研报资讯",
       "publish_time": "2026-12-21 11:25:00",
@@ -342,16 +602,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612213960230710.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "AI制药扩产消息发酵，港股医疗ETF永赢（159366）跟踪指数覆盖AI制药龙头，指数早盘涨超2%",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 10:38:07",
-      "source": "东方财富",
-      "sentiment": "negative",
-      "url": "http://finance.eastmoney.com/a/202612213960064855.html"
     },
     {
       "stock_code": "",
@@ -386,16 +636,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "券商竞逐结售汇业务资格，券商ETF银华（159842）等盘中上涨，机构称当前板块估值已接近历史底部",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 09:46:47",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612213960023381.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "两市ETF融券余额环比减少2.43亿元",
       "type": "市场快讯",
       "publish_time": "2026-12-21 09:29:00",
@@ -426,26 +666,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "券商晨会精华：新一轮产业热度概率正在明显增加",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 08:34:18",
-      "source": "东方财富",
-      "sentiment": "negative",
-      "url": "http://finance.eastmoney.com/a/202612213959982180.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "券商晨会观点速递",
-      "type": "研报资讯",
-      "publish_time": "2026-12-21 08:26:28",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612213959981652.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "人民日报：中式命名走向国际的底气",
       "type": "研报资讯",
       "publish_time": "2026-12-21 07:49:59",
@@ -472,16 +692,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202612203959819777.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "新易盛（300502.SZ）脱水研报：收入确认延后，距年度目标存181.50亿元缺口，NPO接棒决定2027年利润",
-      "type": "研报资讯",
-      "publish_time": "2026-12-19 16:49:23",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612193959756435.html"
     },
     {
       "stock_code": "",
@@ -522,16 +732,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612183959056916.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "森蒂菲罗五根：新质生产力本质上就是提升产业品质",
-      "type": "研报资讯",
-      "publish_time": "2026-12-18 15:55:00",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612183959026258.html"
     },
     {
       "stock_code": "",
@@ -582,16 +782,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612183958987296.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "临近尾盘部分宽基ETF再度放量 沪深300ETF华泰柏瑞15分钟成交超40亿",
-      "type": "市场快讯",
-      "publish_time": "2026-12-18 14:51:19",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612183958970448.html"
     },
     {
       "stock_code": "",
@@ -666,16 +856,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "两市ETF融资余额增加3.86亿元",
-      "type": "市场快讯",
-      "publish_time": "2026-12-18 09:28:00",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612183958824491.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "机器人产业利好不断 业绩高增长概念股出炉",
       "type": "研报资讯",
       "publish_time": "2026-12-18 07:32:45",
@@ -712,16 +892,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612173958256879.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【风口研报】谷歌发布最强网安AI模型!海外监管同步收紧 网安行业或迎新一轮建设周期",
-      "type": "研报资讯",
-      "publish_time": "2026-12-17 15:20:00",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612173957901039.html"
     },
     {
       "stock_code": "",
@@ -796,36 +966,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "【调研快报】南方路机接待投资者调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-16 18:42:36",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612163956979411.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【调研快报】中国电影接待投资者调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-16 16:19:31",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612163956879572.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "高盛分析师表示，霍尔木兹海峡航运中断风险，将推动各国加快能源投资，通过供应多元化、基建扩容来巩固能源安全",
-      "type": "研报资讯",
-      "publish_time": "2026-12-16 14:58:35",
-      "source": "东方财富",
-      "sentiment": "negative",
-      "url": "http://finance.eastmoney.com/a/202612163956826412.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "国产算力放量在即？基金经理关注这些环节",
       "type": "研报资讯",
       "publish_time": "2026-12-16 12:10:41",
@@ -842,16 +982,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612163956703450.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "两市ETF融券余额环比减少1.31亿元",
-      "type": "市场快讯",
-      "publish_time": "2026-12-16 09:40:00",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612163956681736.html"
     },
     {
       "stock_code": "",
@@ -882,16 +1012,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202612163956191786.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "5μm基膜从“高端选项”走向“主流供给” 恩捷股份：储能等场景开拓下游需求保持增长",
-      "type": "研报资讯",
-      "publish_time": "2026-12-15 22:42:00",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612153956125125.html"
     },
     {
       "stock_code": "",
@@ -952,16 +1072,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612153955592123.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "两市ETF融券余额环比减少5712.95万元",
-      "type": "市场快讯",
-      "publish_time": "2026-12-15 09:31:00",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612153955546456.html"
     },
     {
       "stock_code": "",
@@ -1032,16 +1142,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202612143954497013.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "毕马威发布《2026领先不动产科技50报告》",
-      "type": "研报资讯",
-      "publish_time": "2026-12-13 16:50:00",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612133954368863.html"
     },
     {
       "stock_code": "",
@@ -1356,16 +1456,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "国常会明确“国家队”稳市，关注证券ETF国泰（512880）估值低位",
-      "type": "市场快讯",
-      "publish_time": "2026-12-03 13:15:18",
-      "source": "东方财富",
-      "sentiment": "negative",
-      "url": "http://finance.eastmoney.com/a/202612033946420796.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "扩大内需和增强经济内生动力仍是2027年政策主线，沪深300ETF嘉实159919备受资金关注",
       "type": "市场快讯",
       "publish_time": "2026-12-03 10:29:46",
@@ -1476,16 +1566,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "全市场宽基ETF近两周合计“吸金”2528亿元！资金加码核心宽基，沪深300ETF华泰柏瑞510300受关注",
-      "type": "市场快讯",
-      "publish_time": "2026-11-27 13:59:42",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202611273941621684.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "大量资金对宽基ETF“越跌越买”，上证50ETF华夏（510050）近10日“吸金”251亿元，份额规模创近10个月新高",
       "type": "市场快讯",
       "publish_time": "2026-11-26 13:26:29",
@@ -1502,26 +1582,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202611263940480842.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "A股核心资产早盘强势回暖！沪深300ETF华泰柏瑞510300助力把握A股“戴维斯双击”窗口",
-      "type": "市场快讯",
-      "publish_time": "2026-11-24 11:29:28",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202611243938356266.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "稳市政策“组合拳”三箭齐发！沪深300ETF华泰柏瑞510300交投踊跃，单日成交182亿元",
-      "type": "市场快讯",
-      "publish_time": "2026-11-23 11:26:45",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202611233937188268.html"
     },
     {
       "stock_code": "",
@@ -1562,46 +1622,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202611203936059954.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "震荡窗口底仓资产配置需求升温！沪深300ETF华泰柏瑞510300获资金踊跃布局",
-      "type": "市场快讯",
-      "publish_time": "2026-11-19 13:06:59",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202611193934941980.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "全市场宽基ETF近两个交易日合计“吸金”368亿元！沪深300ETF华泰柏瑞510300连日成交显著放量",
-      "type": "市场快讯",
-      "publish_time": "2026-11-18 14:50:38",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202611183934289510.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "行情震荡磨底，上证50ETF华夏（510050）近一个月“吸金”216亿元",
-      "type": "市场快讯",
-      "publish_time": "2026-11-18 10:32:09",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202611183933832534.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "五大险企拟加码高股息资产！红利ETF华泰柏瑞（510880）底仓配置价值有望再获夯实",
-      "type": "市场快讯",
-      "publish_time": "2026-11-03 14:10:11",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202611033920125997.html"
     }
   ]
 };
