@@ -1,8 +1,78 @@
-// L1 市场级新闻舆情 - 自动生成于 2026-12-31 20:43
+// L1 市场级新闻舆情 - 自动生成于 2027-01-01 21:01
 window.__NEWS_DATA__ = {
-  "date": "2026-12-31",
-  "total": 161,
+  "date": "2027-01-01",
+  "total": 162,
   "data": [
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "十大券商把脉2027年A股：结构性机会增多，下半年震荡向上概率更大",
+      "type": "研报资讯",
+      "publish_time": "2027-01-01 22:10:55",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202701013969892572.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "【实探】2026年国际金价“先扬后抑”，新年首日小克重投资金条受追捧",
+      "type": "研报资讯",
+      "publish_time": "2027-01-01 21:51:12",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202701013969888790.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "胜宏科技（300476.SZ）脱水研报：mSAP产能满产，2027年份额与毛利率取决于新产能爬坡",
+      "type": "研报资讯",
+      "publish_time": "2027-01-01 19:01:42",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202701013969869778.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "刘国中在北京调研农业普查工作",
+      "type": "调研信息",
+      "publish_time": "2027-01-01 18:33:00",
+      "source": "东方财富",
+      "sentiment": "neutral",
+      "url": "http://finance.eastmoney.com/a/202701013969889492.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "券商1月金股出炉 涉及消费、半导体等领域",
+      "type": "研报资讯",
+      "publish_time": "2027-01-01 13:56:15",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202701013969833392.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "侨乡碉楼的“二次活化”：从世界遗产到可运营资产",
+      "type": "研报资讯",
+      "publish_time": "2027-01-01 09:00:00",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202701013969823541.html"
+    },
+    {
+      "stock_code": "",
+      "stock_name": "",
+      "title": "券商1月金股出炉 11只金股获至少2家券商推荐",
+      "type": "研报资讯",
+      "publish_time": "2027-01-01 08:14:00",
+      "source": "东方财富",
+      "sentiment": "positive",
+      "url": "http://finance.eastmoney.com/a/202701013969809697.html"
+    },
     {
       "stock_code": "",
       "stock_name": "",
@@ -82,16 +152,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612313969372112.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "【调研快报】金石资源接待开源证券等5家机构调研",
-      "type": "调研信息",
-      "publish_time": "2026-12-31 19:50:03",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612313969368017.html"
     },
     {
       "stock_code": "",
@@ -212,16 +272,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612313969207123.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "为券商衍生品交易划六条红线！证监会征求意见",
-      "type": "研报资讯",
-      "publish_time": "2026-12-31 16:08:36",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612313969469172.html"
     },
     {
       "stock_code": "",
@@ -586,16 +636,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "4家券商密集申请结售汇，持牌券商将增至11家",
-      "type": "研报资讯",
-      "publish_time": "2026-12-29 20:46:00",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612293967034934.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "杨浦：打通长护险养老服务消费券核销堵点，防范资金错发、套取风险",
       "type": "研报资讯",
       "publish_time": "2026-12-29 19:29:23",
@@ -622,16 +662,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "positive",
       "url": "http://finance.eastmoney.com/a/202612293967171231.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "重庆农商行：创新活体抵押模式 破解生猪养殖融资难题",
-      "type": "研报资讯",
-      "publish_time": "2026-12-29 18:09:42",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612293966897331.html"
     },
     {
       "stock_code": "",
@@ -696,16 +726,6 @@ window.__NEWS_DATA__ = {
     {
       "stock_code": "",
       "stock_name": "",
-      "title": "中金研报称中国消费产业迈入品牌全球化新阶段 建议把握三条主线",
-      "type": "研报资讯",
-      "publish_time": "2026-12-29 08:49:00",
-      "source": "东方财富",
-      "sentiment": "neutral",
-      "url": "http://finance.eastmoney.com/a/202612293966591658.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
       "title": "灵巧手成机器人领域高增长赛道 15只概念股获3家及以上机构评级",
       "type": "研报资讯",
       "publish_time": "2026-12-29 08:00:00",
@@ -722,16 +742,6 @@ window.__NEWS_DATA__ = {
       "source": "东方财富",
       "sentiment": "neutral",
       "url": "http://finance.eastmoney.com/a/202612283965988473.html"
-    },
-    {
-      "stock_code": "",
-      "stock_name": "",
-      "title": "从废品站到转炉，城市废钢正变成高价值“精料”",
-      "type": "研报资讯",
-      "publish_time": "2026-12-28 21:48:39",
-      "source": "东方财富",
-      "sentiment": "positive",
-      "url": "http://finance.eastmoney.com/a/202612283965949139.html"
     },
     {
       "stock_code": "",
